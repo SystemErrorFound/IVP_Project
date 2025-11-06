@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter notebooks checkpoints and outputs
+.ipynb_checkpoints/
+*.ipynb
+
+# VS Code settings
+.vscode/
+
+# Model weights and large binary artifacts
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# Dataset archives
+*.zip
+*.tar.gz
+
+# Secrets and credentials
+.env
+credentials.json
+*.pem
+*.key
+secrets.txt
+
+# Backups and temporary files
+*.bak
+*.tmp
+
+# OS files
+Thumbs.db
+.DS_Store
