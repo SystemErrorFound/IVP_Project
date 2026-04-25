@@ -48,24 +48,6 @@ Then the analyzer turns that into planner-friendly numbers and flags.
 - Compute walkability and safety scores.
 - Emit actionable risk/infrastructure flags.
 
----
-
-## Scoring Formulas
-
-### Walkability Score
-
-`S_walk = (0.25 * M_area) + (0.25 * M_width) + (0.30 * M_continuity) + (0.20 * M_obstacle)`
-
-Where metrics represent sidewalk area, width quality, path continuity, and obstacle burden.
-
-### Safety Score
-
-`S_safety = (0.30 * M_barrier) + (0.30 * M_separation) + (0.20 * M_crosswalk) + (0.20 * M_open)`
-
-Where metrics represent protective barriers, pedestrian-traffic separation, crosswalk availability, and open-space conditions.
-
----
-
 ## Actionable Flags (Examples)
 
 - `NARROW_PATH_DETECTED`
@@ -76,20 +58,6 @@ Where metrics represent protective barriers, pedestrian-traffic separation, cros
 
 These flags make outputs interpretable for urban planners and policy teams.
 
----
-
-## Project Structure
-
-```text
-IVP_Project/
-|-- trainingyolo.py
-|-- SegFormerModel/
-|   |-- config.json
-|   `-- preprocessor_config.json
-`-- README.md
-```
-
----
 
 ## Quick Start
 
@@ -118,13 +86,3 @@ This hybrid SegFormer + YOLOv8-seg framework moves urban assessment from manual 
 - dynamic behavioral risk
 
 In short: better street intelligence for safer, more walkable cities.
-
----
-
-## License
-
-Add your preferred license here (for example: MIT, Apache-2.0, or institution-specific terms).
-
----
-
-Made with care for human-friendly streets. (^-^)
